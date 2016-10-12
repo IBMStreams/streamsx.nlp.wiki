@@ -1,5 +1,3 @@
-# Getting Started
-
 Download and build the toolkit yourself from the source.
 
 *Directory structure*
