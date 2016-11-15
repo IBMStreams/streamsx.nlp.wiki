@@ -2,7 +2,7 @@ Download and build the toolkit yourself from the source.
 
 *Directory structure*
 
-1. `com.ibm.streamsx.text` - the toolkit directory containing the operators, functions and libraries
+1. `com.ibm.streamsx.nlp` - the toolkit directory containing the operators, functions and libraries
 2. `samples` - Sample projects demonstrating the usage of each toolkit operator and function
 3. `setup` - File for the installation procedure of required modules
 4. `test` - Test suits for regression and performance tests.
@@ -11,7 +11,7 @@ Download and build the toolkit yourself from the source.
 
 The toolkit needs to be build before you can use it in a SPL application.
 
-To build the toolkit libraries, `cd` to the `com.ibm.streamsx.text` folder and run the make command:
+To build the toolkit libraries, `cd` to the `com.ibm.streamsx.nlp` folder and run the make command:
 
     make all
 
@@ -38,8 +38,8 @@ To build and launch a sample application, `cd` to the `samples/<SAMPLE_APP>` fol
 
 ## Generate the documentation
 
-Call `make make-doc` in the `com.ibm.streamsx.text` directory to generate the toolkit documentation pages.
-Open the `index.html` file with your browser in the `com.ibm.streamsx.text/doc/spldoc/html` folder to view the toolkit reference documentation.
+Call `make make-doc` in the `com.ibm.streamsx.nlp` directory to generate the toolkit documentation pages.
+Open the `index.html` file with your browser in the `com.ibm.streamsx.nlp/doc/spldoc/html` folder to view the toolkit reference documentation.
 
 ## Running the test cases
 
