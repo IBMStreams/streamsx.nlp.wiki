@@ -1,5 +1,5 @@
-Welcome to the streamsx.text wiki!
+Welcome to the streamsx.nlp wiki!
 
-[Features](https://github.com/IBMStreams/streamsx.text/wiki/Features)
+[Features](https://github.com/IBMStreams/streamsx.nlp/wiki/Features)
 
-[Getting Started](https://github.com/IBMStreams/streamsx.text/wiki/Getting-Started)
+[Getting Started](https://github.com/IBMStreams/streamsx.nlp/wiki/Getting-Started)
