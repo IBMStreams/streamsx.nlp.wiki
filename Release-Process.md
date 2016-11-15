@@ -1,4 +1,4 @@
-The Text toolkit follows a on-demand release process.  A release is published upon request.
+The Natural Language Processing (NLP) toolkit follows a on-demand release process.  A release is published upon request.
 
 To submit a request, please open an issue with the following information:
 * What version of Streams this release needs to support? - This allows us to see which branch we need to release from.
