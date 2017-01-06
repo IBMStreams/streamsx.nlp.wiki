@@ -43,6 +43,6 @@ Open the `index.html` file with your browser in the `com.ibm.streamsx.nlp/doc/sp
 
 ## Running the test cases
 
-Call `./runtests.py -f alltests.txt` in the `test/feature` directory to perform the regression test.
+Call `./runtests.py -f alltests.txt` in the `test` directory to perform the regression test.
 This compiles and launches each sample application and verifies the resulting output.
 At the end of the test run, the result is printed to the terminal output.
